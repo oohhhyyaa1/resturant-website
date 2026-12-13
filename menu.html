@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Full Menu | FoodHub</title>
+    <title>Full Menu | FoodHub</title><meta name="description" content="Explore FoodHub's signature starters, mains, desserts, and refreshing drinks."><meta property="og:type" content="website"><meta property="og:title" content="Full Menu | FoodHub"><meta property="og:description" content="Explore FoodHub's signature starters, mains, desserts, and refreshing drinks."><meta property="og:image" content="./assets/images/logo.svg">
   <meta name="description" content="Explore the FoodHub menu, from signature starters and mains to desserts and refreshing drinks.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Full Menu | FoodHub">
@@ -14,16 +14,16 @@
     
 
     <link rel="stylesheet" href="./assets/css/tailwind.css">
-  <link rel="stylesheet" href="./assets/css/foodhub.css">
+  <link rel="stylesheet" href="./assets/css/tailwind.css"><link rel="stylesheet" href="./assets/css/foodhub.css">
     
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     
-  <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml">
+  
   <link rel="alternate icon" href="./assets/images/logo.svg">
-</head>
+<link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml"><link rel="alternate icon" href="./assets/images/logo.svg"></head>
 <body class="font-rubik">
     <div class="container mx-auto">
       <header>
@@ -42,12 +42,12 @@
             </ul>
 
             <div class="navbar-btn-group flex items-center gap-6">
-              <button class="shopping-cart-btn relative bg-cultured w-12 h-12 rounded-full flex justify-center items-center border-2 border-white" aria-label="Open shopping cart">
+              <button class="shopping-cart-btn relative bg-cultured w-12 h-12 rounded-full flex justify-center items-center border-2 border-white" aria-label="Open shopping cart" aria-label="Open shopping cart">
                 <img src="./assets/images/cart.svg" alt="shopping cart icon" width="18" />
                 <span class="count absolute -top-0.5 -right-0.5 bg-saffron text-space-cadet text-xs font-medium h-5 min-w-5 flex items-center px-1.5 rounded-full" aria-live="polite">0</span>
               </button>
 
-              <button class="menu-toggle-btn flex flex-col w-5 gap-1 md:hidden" aria-label="Toggle navigation menu" aria-expanded="false">
+              <button class="menu-toggle-btn flex flex-col w-5 gap-1 md:hidden" aria-label="Toggle navigation menu" aria-expanded="false" aria-label="Toggle navigation menu" aria-expanded="false">
                 <span class="line one bg-space-cadet w-5 h-0.5 rounded transition-all duration-250"></span>
                 <span class="line two bg-space-cadet w-5 h-0.5 rounded transition-all duration-250"></span>
                 <span class="line three bg-space-cadet w-5 h-0.5 rounded transition-all duration-250"></span>
@@ -57,7 +57,7 @@
         </nav>
 
         <div class="cart-box fixed bottom-0 right-0 max-w-md w-full h-[calc(100vh-91px)] bg-white/90 backdrop-blur-lg shadow-xl translate-x-full invisible z-50">
-          <ul class="cart-box-ul h-full p-8 pb-32 overflow-y-auto" aria-live="polite"><li class="cart-heading text-space-cadet text-xl font-semibold mb-8">Your order</li><li class="cart-empty text-rhythm text-sm">Your cart is empty.</li></ul><div class="cart-total p-5 border-t border-b border-gray-200"><p class="total-text flex justify-between font-semibold text-space-cadet">Subtotal: <span class="total-price text-space-cadet">Rs 0</span></p></div>
+          <ul class="cart-box-ul h-full p-8 pb-32 overflow-y-auto" aria-live="polite"><li class="cart-heading text-space-cadet text-xl font-semibold mb-8">Your order</li><li class="cart-empty text-rhythm text-sm">Your cart is empty.</li></ul><div class="cart-total p-5 border-t border-b border-gray-200"><p class="total-text flex justify-between font-semibold text-space-cadet">Subtotal: <span class="total-price text-space-cadet">Rs 0</span></p></div><div class="cart-total p-5 border-t border-b border-gray-200"><p class="total-text flex justify-between font-semibold text-space-cadet">Subtotal: <span class="total-price text-space-cadet">Rs 0</span></p></div>
 
           <div class="cart-btn-group bg-white fixed bottom-0 left-0 right-0 flex justify-between items-center gap-5 p-5 border-t border-gray-200">
             <button class="btn btn-secondary px-6 py-3 bg-cultured text-space-cadet font-medium rounded-lg hover:bg-gray-200 transition-colors">View order</button>
@@ -80,7 +80,7 @@
 <button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="desserts" aria-pressed="false">Desserts</button>
 <button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="drinks" aria-pressed="false">Drinks</button>
 </div>
-<div class="products-grid menu-products-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+<div class="menu-filters flex flex-wrap justify-center gap-3 mb-10" role="group" aria-label="Filter menu by category"><button type="button" class="filter-btn active px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="starters" aria-pressed="false">Starters</button><button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="mains" aria-pressed="false">Mains</button><button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="desserts" aria-pressed="false">Desserts</button><button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="drinks" aria-pressed="false">Drinks</button></div><div class="products-grid menu-products-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
             
             <a href="#" class="group">
               <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
