@@ -6,12 +6,18 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FoodHub | Premium Dining Experience</title>
+  <meta name="description" content="Discover FoodHub's signature dishes, fresh ingredients, and memorable dining in Karachi. Explore our menu and reserve your table.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FoodHub | Premium Dining Experience">
+  <meta property="og:description" content="Discover FoodHub's signature dishes, fresh ingredients, and memorable dining in Karachi. Explore our menu and reserve your table.">
+  <meta property="og:image" content="./assets/images/logo.svg">
+  <meta name="theme-color" content="#292641">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind.config.js"></script>
+  
 
-  <link rel="stylesheet" href="./assets/css/foodhub.css" />
-  <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/tailwind.css">
+  <link rel="stylesheet" href="./assets/css/foodhub.css">
+  
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,7 +25,9 @@
     href="https://fonts.googleapis.com/css2?family=Monoton&family=Rubik:wght@300;400;500;600;700;800;900&display=swap"
     rel="stylesheet" />
 
-  <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" />
+  
+  <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="./assets/images/logo.svg">
 </head>
 
 <body class="font-rubik">
@@ -61,8 +69,7 @@
               class="shopping-cart-btn relative bg-cultured w-12 h-12 rounded-full flex justify-center items-center border-2 border-white"
               aria-label="Shopping Cart">
               <img src="./assets/images/cart.svg" alt="shopping cart icon" width="18" />
-              <span
-                class="count absolute -top-0.5 -right-0.5 bg-saffron text-space-cadet text-xs font-medium h-5 min-w-5 flex items-center px-1.5 rounded-full">5</span>
+              <span class="count absolute -top-0.5 -right-0.5 bg-saffron text-space-cadet text-xs font-medium h-5 min-w-5 flex items-center px-1.5 rounded-full" aria-live="polite">0</span>
             </button>
 
             <button class="menu-toggle-btn flex flex-col w-5 gap-1 md:hidden" aria-label="Toggle Navigation Menu">
@@ -76,91 +83,7 @@
 
       <div
         class="cart-box fixed bottom-0 right-0 max-w-md w-full h-[calc(100vh-91px)] bg-white/90 backdrop-blur-lg shadow-xl translate-x-full invisible z-50">
-        <ul class="cart-box-ul h-full p-8 pb-32 overflow-y-auto">
-          <h3 class="cart-h4 text-space-cadet text-xl font-semibold mb-8">
-            Your Current Order
-          </h3>
-
-          <li class="mb-6">
-            <a href="#" class="cart-item flex items-center bg-cultured hover:bg-gray-100 transition-colors">
-              <div class="img-box w-16 h-16 mr-4 overflow-hidden">
-                <img src="./assets/images/menu1.jpg" alt="Saumon gravlax dish"
-                  class="product-img w-full h-full object-cover transition-transform duration-300 hover:scale-105" />
-              </div>
-              <h5 class="product-name text-space-cadet font-medium text-sm flex-grow">
-                Saumon Gravlax
-              </h5>
-              <p
-                class="product-price bg-saffron text-space-cadet font-medium w-20 h-16 flex items-center justify-center text-lg">
-                <span class="text-xs mt-1">Rs</span>1,450
-              </p>
-            </a>
-          </li>
-
-          <li class="mb-6">
-            <a href="#" class="cart-item flex items-center bg-cultured hover:bg-gray-100 transition-colors">
-              <div class="img-box w-16 h-16 mr-4 overflow-hidden">
-                <img src="./assets/images/menu2.jpg" alt="Chevre fried with honey dish"
-                  class="product-img w-full h-full object-cover transition-transform duration-300 hover:scale-105" />
-              </div>
-              <h5 class="product-name text-space-cadet font-medium text-sm flex-grow">
-                Chevre with Honey
-              </h5>
-              <p
-                class="product-price bg-saffron text-space-cadet font-medium w-20 h-16 flex items-center justify-center text-lg">
-                <span class="text-xs mt-1">Rs</span>1,980
-              </p>
-            </a>
-          </li>
-
-          <li class="mb-6">
-            <a href="#" class="cart-item flex items-center bg-cultured hover:bg-gray-100 transition-colors">
-              <div class="img-box w-16 h-16 mr-4 overflow-hidden">
-                <img src="./assets/images/menu3.jpg" alt="Crispy fish dish"
-                  class="product-img w-full h-full object-cover transition-transform duration-300 hover:scale-105" />
-              </div>
-              <h5 class="product-name text-space-cadet font-medium text-sm flex-grow">
-                Crispy Fish
-              </h5>
-              <p
-                class="product-price bg-saffron text-space-cadet font-medium w-20 h-16 flex items-center justify-center text-lg">
-                <span class="text-xs mt-1">Rs</span>780
-              </p>
-            </a>
-          </li>
-
-          <li class="mb-6">
-            <a href="#" class="cart-item flex items-center bg-cultured hover:bg-gray-100 transition-colors">
-              <div class="img-box w-16 h-16 mr-4 overflow-hidden">
-                <img src="./assets/images/menu4.jpg" alt="Stracciatella dish"
-                  class="product-img w-full h-full object-cover transition-transform duration-300 hover:scale-105" />
-              </div>
-              <h5 class="product-name text-space-cadet font-medium text-sm flex-grow">
-                Stracciatella
-              </h5>
-              <p
-                class="product-price bg-saffron text-space-cadet font-medium w-20 h-16 flex items-center justify-center text-lg">
-                <span class="text-xs mt-1">Rs</span>1,650
-              </p>
-            </a>
-          </li>
-
-          <li class="mb-6">
-            <a href="#" class="cart-item flex items-center bg-cultured hover:bg-gray-100 transition-colors">
-              <div class="img-box w-16 h-16 mr-4 overflow-hidden">
-                <img src="./assets/images/menu5.jpg" alt="Sea bream carpaccio dish"
-                  class="product-img w-full h-full object-cover transition-transform duration-300 hover:scale-105" />
-              </div>
-              <h5 class="product-name text-space-cadet font-medium text-sm flex-grow">
-                Sea Bream Carpaccio
-              </h5>
-              <p
-                class="product-price bg-saffron text-space-cadet font-medium w-20 h-16 flex items-center justify-center text-lg">
-                <span class="text-xs mt-1">Rs</span>2,350
-              </p>
-            </a>
-          </li>
-        </ul>
+        <ul class="cart-box-ul h-full p-8 pb-32 overflow-y-auto" aria-live="polite"><li class="cart-heading text-space-cadet text-xl font-semibold mb-8">Your order</li><li class="cart-empty text-rhythm text-sm">Your cart is empty.</li></ul><div class="cart-total p-5 border-t border-b border-gray-200"><p class="total-text flex justify-between font-semibold text-space-cadet">Subtotal: <span class="total-price text-space-cadet">Rs 0</span></p></div>
 
         <div class="cart-total p-5 border-t border-b border-gray-200">
           <p class="total-text flex justify-between font-semibold text-space-cadet">
@@ -204,14 +127,14 @@
               <a href="#menu">
                 <button
                   class="btn-primary flex items-center gap-3 px-6 py-3.5 rounded-lg font-medium text-space-cadet hover:scale-105 transition-transform">
-                  <img src="./assets/images/menu.svg" alt="menu icon" width="18" />
+                  <img loading="lazy" src="./assets/images/menu.svg" alt="menu icon" width="18" />
                   Explore Our Menu
                 </button>
               </a>
               <a href="#about">
                 <button
                   class="btn-secondary flex items-center gap-3 px-6 py-3.5 rounded-lg font-medium text-space-cadet hover:scale-105 transition-transform">
-                  <img src="./assets/images/arrow.svg" alt="arrow icon" width="18" />
+                  <img loading="lazy" src="./assets/images/arrow.svg" alt="arrow icon" width="18" />
                   Discover Our Story
                 </button>
               </a>
@@ -241,15 +164,15 @@
                 loading="lazy" />
               <img src="./assets/images/food3.png" alt="Premium seafood dish" class="food-img food-3" width="200"
                 loading="lazy" />
-              <img src="./assets/images/dialog-1.svg" alt="Customer review: 'Best restaurant in town!'"
+              <img loading="lazy" src="./assets/images/dialog-1.svg" alt="Customer review: 'Best restaurant in town!'"
                 class="dialog dialog-1" width="230" />
-              <img src="./assets/images/dialog-2.svg" alt="Special offer: 'Try our new seasonal menu'"
+              <img loading="lazy" src="./assets/images/dialog-2.svg" alt="Special offer: 'Try our new seasonal menu'"
                 class="dialog dialog-2" width="230" />
-              <img src="./assets/images/circle.svg" alt="decorative circle" class="shape shape-1" width="25" />
-              <img src="./assets/images/circle.svg" alt="decorative circle" class="shape shape-2" width="15" />
-              <img src="./assets/images/circle.svg" alt="decorative circle" class="shape shape-3" width="30" />
-              <img src="./assets/images/ring.svg" alt="decorative ring" class="shape shape-4" width="60" />
-              <img src="./assets/images/ring.svg" alt="decorative ring" class="shape shape-5" width="40" />
+              <img loading="lazy" src="./assets/images/circle.svg" alt="decorative circle" class="shape shape-1" width="25" />
+              <img loading="lazy" src="./assets/images/circle.svg" alt="decorative circle" class="shape shape-2" width="15" />
+              <img loading="lazy" src="./assets/images/circle.svg" alt="decorative circle" class="shape shape-3" width="30" />
+              <img loading="lazy" src="./assets/images/ring.svg" alt="decorative ring" class="shape shape-4" width="60" />
+              <img loading="lazy" src="./assets/images/ring.svg" alt="decorative ring" class="shape shape-5" width="40" />
             </div>
           </div>
         </div>
@@ -258,7 +181,7 @@
         <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div class="relative">
             <div class="relative overflow-hidden rounded-2xl shadow-xl">
-              <img src="./assets/images/about-image.jpg" alt="FoodHub restaurant interior"
+              <img loading="lazy" src="./assets/images/about-image.jpg" alt="FoodHub restaurant interior"
                 class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700" />
             </div>
 
@@ -299,7 +222,7 @@
             </p>
 
             <div class="flex items-center gap-4">
-              <img src="./assets/images/signature.png" alt="Chef's signature" class="w-32 opacity-90" />
+              <img loading="lazy" src="./assets/images/signature.png" alt="Chef's signature" class="w-32 opacity-90" />
               <p class="text-rhythm text-sm italic">
                 Executive Chef Michael Rodriguez
               </p>
@@ -443,7 +366,7 @@
                 <div
                   class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
                   <div class="relative overflow-hidden">
-                    <img src="./assets/images/menu1.jpg" alt="Black Truffle Risotto"
+                    <img loading="lazy" src="./assets/images/menu1.jpg" alt="Black Truffle Risotto"
                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
                     <div
                       class="card-badge absolute top-4 left-4 bg-pistachio text-space-cadet px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1">
@@ -483,7 +406,7 @@
                 <div
                   class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
                   <div class="relative overflow-hidden">
-                    <img src="./assets/images/menu2.jpg" alt="Royal Butter Chicken"
+                    <img loading="lazy" src="./assets/images/menu2.jpg" alt="Royal Butter Chicken"
                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
                     <div
                       class="card-badge absolute top-4 left-4 bg-red-orange-crayola text-space-cadet px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1">
@@ -523,7 +446,7 @@
                 <div
                   class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
                   <div class="relative overflow-hidden">
-                    <img src="./assets/images/menu3.jpg" alt="Salmon Tataki"
+                    <img loading="lazy" src="./assets/images/menu3.jpg" alt="Salmon Tataki"
                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
                   </div>
                   <div class="product-content p-6">
@@ -558,7 +481,7 @@
                 <div
                   class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
                   <div class="relative overflow-hidden">
-                    <img src="./assets/images/menu4.jpg" alt="Wild Mushroom Ravioli"
+                    <img loading="lazy" src="./assets/images/menu4.jpg" alt="Wild Mushroom Ravioli"
                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
                     <div
                       class="card-badge absolute top-4 left-4 bg-pistachio text-space-cadet px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1">
@@ -598,7 +521,7 @@
                 <div
                   class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
                   <div class="relative overflow-hidden">
-                    <img src="./assets/images/menu5.jpg" alt="Angus Ribeye Steak"
+                    <img loading="lazy" src="./assets/images/menu5.jpg" alt="Angus Ribeye Steak"
                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
                   </div>
                   <div class="product-content p-6">
@@ -633,7 +556,7 @@
                 <div
                   class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
                   <div class="relative overflow-hidden">
-                    <img src="./assets/images/menu1.jpg" alt="Mediterranean Bowl"
+                    <img loading="lazy" src="./assets/images/menu1.jpg" alt="Mediterranean Bowl"
                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
                     <div
                       class="card-badge absolute top-4 left-4 bg-pistachio text-space-cadet px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1">
@@ -680,7 +603,7 @@
             <a href="menu.html">
               <button
                 class="btn-primary flex items-center gap-3 px-8 py-3.5 rounded-lg font-medium text-space-cadet mx-auto hover:scale-105 transition-transform">
-                <img src="./assets/images/menu.svg" alt="menu icon" width="18" />
+                <img loading="lazy" src="./assets/images/menu.svg" alt="menu icon" width="18" />
                 View Complete Menu
               </button>
             </a>
@@ -725,7 +648,7 @@
 
               <div class="customer-info flex items-center gap-4">
                 <div class="customer-img-box w-12 h-12 rounded-full overflow-hidden">
-                  <img src="./assets/images/testimonials1.jpg" alt="Emma Newman"
+                  <img loading="lazy" src="./assets/images/testimonials1.jpg" alt="Emma Newman"
                     class="customer-img w-full h-full object-cover" />
                 </div>
                 <div class="customer-details">
@@ -761,7 +684,7 @@
 
               <div class="customer-info flex items-center gap-4">
                 <div class="customer-img-box w-12 h-12 rounded-full overflow-hidden">
-                  <img src="./assets/images/testimonials2.jpg" alt="Paul Trueman"
+                  <img loading="lazy" src="./assets/images/testimonials2.jpg" alt="Paul Trueman"
                     class="customer-img w-full h-full object-cover" />
                 </div>
                 <div class="customer-details">
@@ -796,7 +719,7 @@
 
               <div class="customer-info flex items-center gap-4">
                 <div class="customer-img-box w-12 h-12 rounded-full overflow-hidden">
-                  <img src="./assets/images/testimonials1.jpg" alt="Sarah Chen"
+                  <img loading="lazy" src="./assets/images/testimonials1.jpg" alt="Sarah Chen"
                     class="customer-img w-full h-full object-cover" />
                 </div>
                 <div class="customer-details">
@@ -866,13 +789,25 @@
       </section>
     </main>
 
-    <footer class="bg-space-cadet text-white py-12 px-4 md:px-8 lg:px-16">
+    <section id="reservation" class="py-20 px-4 md:px-8 lg:px-16 bg-gray-50">
+<div class="max-w-3xl mx-auto">
+<h2 class="section-title text-3xl md:text-4xl font-bold text-space-cadet text-center mb-4">Reserve a Table</h2>
+<p class="text-rhythm text-center mb-8">Plan your next FoodHub experience.</p>
+<form id="reservation-form" class="grid grid-cols-1 md:grid-cols-2 gap-5 bg-white p-6 md:p-8 rounded-2xl shadow-lg" novalidate>
+<label class="text-space-cadet text-sm font-medium">Name<input name="name" autocomplete="name" required minlength="2" class="mt-2 w-full border border-gray-300 rounded-lg p-3" /></label>
+<label class="text-space-cadet text-sm font-medium">Phone<input name="phone" type="tel" autocomplete="tel" required pattern="[0-9+() -]{7,20}" class="mt-2 w-full border border-gray-300 rounded-lg p-3" /></label>
+<label class="text-space-cadet text-sm font-medium">Date<input name="date" type="date" required class="mt-2 w-full border border-gray-300 rounded-lg p-3" /></label>
+<label class="text-space-cadet text-sm font-medium">Time<input name="time" type="time" required class="mt-2 w-full border border-gray-300 rounded-lg p-3" /></label>
+<label class="text-space-cadet text-sm font-medium md:col-span-2">Party size<input name="partySize" type="number" min="1" max="20" value="2" required class="mt-2 w-full border border-gray-300 rounded-lg p-3" /></label>
+<button type="submit" class="btn-primary px-6 py-3 rounded-lg font-medium md:col-span-2">Request reservation</button>
+<p id="reservation-message" class="md:col-span-2 text-sm text-space-cadet" role="status" aria-live="polite"></p>
+</form></div></section>\n<footer class="bg-space-cadet text-white py-12 px-4 md:px-8 lg:px-16">
   <div class="max-w-7xl mx-auto">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
       
       <div class="footer-brand">
         <a href="#home">
-          <img
+          <img loading="lazy"
             src="./assets/images/logo-footer.svg"
             alt="FoodHub Logo"
             class="footer-logo w-32 mb-4"
