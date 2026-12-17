@@ -205,6 +205,28 @@ function start() {
     window.lenis ? window.lenis.scrollTo(y) : window.scrollTo({ top: y, behavior: reduced ? "auto" : "smooth" });
   }));
 
+  let drag = null, velocity = 0, twist = 0, toss = 0;
+  home.addEventListener("pointerdown", e => {
+    if (reduced || e.button || e.target.closest("a, button")) return;
+    drag = { x: e.clientX, y: e.clientY, last: e.clientX, moved: 0 };
+    home.classList.add("grabbing");
+  });
+  addEventListener("pointermove", e => {
+    if (!drag) return;
+    velocity = (e.clientX - drag.last) * .009;
+    twist += velocity;
+    drag.last = e.clientX;
+    drag.moved = Math.max(drag.moved, Math.hypot(e.clientX - drag.x, e.clientY - drag.y));
+  }, { passive: true });
+  const release = e => {
+    if (!drag) return;
+    if (e.type === "pointerup" && drag.moved < 8) toss = 1;
+    drag = null;
+    home.classList.remove("grabbing");
+  };
+  addEventListener("pointerup", release);
+  addEventListener("pointercancel", release);
+
   const smooth = x => x * x * (3 - 2 * x);
   const clamp01 = x => Math.min(1, Math.max(0, x));
   const born = performance.now();
@@ -229,18 +251,26 @@ function start() {
       bodyMat.color.set(plates[current].body);
       rim.visible = !!plates[current].rim;
     }
-    const burst = Math.sin(f * Math.PI);
+    if (!drag) {
+      // coast after a fling, then settle so the food sits upright again
+      twist += velocity;
+      velocity *= .95;
+      if (Math.abs(velocity) < .02) twist += (Math.round(twist / (Math.PI * 2)) * Math.PI * 2 - twist) * .04;
+    } else velocity *= .8;
+    toss *= .955;
+    const swap = Math.sin(f * Math.PI);
+    const burst = swap + Math.sin(toss * Math.PI) * .7;
     const intro = reduced ? 1 : smooth(clamp01((now - born) / 1500));
 
     flip.rotation.y = reduced ? 0 : f * Math.PI * 2;
-    spin.rotation.z = -progress * Math.PI * 2 - (1 - intro) * 2.5 - t * .03;
+    spin.rotation.z = -progress * Math.PI * 2 - (1 - intro) * 2.5 - t * .03 - twist;
     rig.rotation.set(-.42 + eased.y * .25, eased.x * .35, 0);
     rig.position.set(baseX, baseY + Math.sin(t * .8) * .06, 0);
-    rig.scale.setScalar(baseS * (.6 + .4 * intro) * (1 - burst * .12));
+    rig.scale.setScalar(baseS * (.6 + .4 * intro) * (1 - swap * .12 + Math.sin(toss * Math.PI) * .05));
 
     for (const o of items) {
       const u = o.userData;
-      const a = u.a + t * u.speed + progress * .9;
+      const a = u.a + t * u.speed + progress * .9 - twist * .5;
       const d = u.d * (1 + burst * .55 + (1 - intro) * 1.5);
       o.position.set(Math.cos(a) * d, Math.sin(a) * d * .93 + Math.sin(t + u.phase) * .1, u.z * (1 + burst));
       o.scale.setScalar(u.s);

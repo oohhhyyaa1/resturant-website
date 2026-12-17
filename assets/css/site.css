@@ -13,7 +13,7 @@
   --radius: 22px;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
 body { font: 400 16px/1.65 "Rubik", sans-serif; color: var(--ink); background: var(--paper); overflow-x: clip; }
 img { max-width: 100%; display: block; }
 ul { list-style: none; }
@@ -66,6 +66,10 @@ h2 { font-size: clamp(2.2rem, 5.5vw, 4.4rem); font-weight: 800; }
 .dots button[aria-current]::before { height: 22px; background: var(--saffron); }
 
 .skip { position: absolute; right: var(--pad); bottom: 24px; pointer-events: auto; color: var(--white); font-size: .9rem; text-decoration: underline; text-underline-offset: 4px; }
+
+.home { touch-action: pan-y; cursor: grab; }
+.home.grabbing { cursor: grabbing; user-select: none; }
+.hint { position: absolute; left: 72%; translate: -50% 0; bottom: 24px; width: max-content; font-size: .85rem; color: var(--on-ink); }
 
 /* marquee */
 .marquee { background: var(--saffron); overflow: hidden; padding: 20px 0; rotate: -1.5deg; scale: 1.03; position: relative; z-index: 2; margin-block: -24px; }
@@ -179,6 +183,27 @@ h2 { font-size: clamp(2.2rem, 5.5vw, 4.4rem); font-weight: 800; }
 .toast { position: fixed; z-index: 35; left: 50%; bottom: 24px; translate: -50% 20px; background: var(--ink); color: var(--white); padding: 12px 22px; border-radius: 99px; font-size: .9rem; opacity: 0; pointer-events: none; transition: .3s; width: max-content; max-width: 90vw; box-shadow: 0 10px 30px rgb(0 0 0 / .25); }
 .toast.show { opacity: 1; translate: -50% 0; }
 
+/* interaction */
+.progress { position: fixed; inset: 0 0 auto; height: 4px; z-index: 45; background: var(--saffron); transform-origin: left; transform: scaleX(0); }
+.cursor { position: fixed; top: 0; left: 0; z-index: 70; width: 34px; height: 34px; margin: -17px; border: 2px solid var(--saffron); border-radius: 50%; pointer-events: none; opacity: 0; transition: opacity .2s, scale .25s, background-color .25s; }
+.cursor.on { opacity: 1; }
+.cursor.big { scale: 1.7; background: color-mix(in srgb, var(--saffron) 18%, transparent); }
+.spark { position: fixed; top: -5px; left: -5px; z-index: 65; width: 10px; height: 10px; border-radius: 3px; background: var(--saffron); border: 1px solid var(--ink); pointer-events: none; }
+.peek { position: fixed; top: 0; left: 0; z-index: 25; width: 230px; height: 170px; object-fit: cover; border-radius: 18px; border: 4px solid var(--white); pointer-events: none; opacity: 0; scale: .6; transition: opacity .25s, scale .25s; box-shadow: 0 18px 40px color-mix(in srgb, var(--ink) 30%, transparent); }
+.peek.on { opacity: 1; scale: 1; }
+.dish-photo img { transition: scale .5s; }
+.dish:hover .dish-photo img { scale: 1.08; }
+.wordmark { display: flex; justify-content: center; margin-top: 30px; font: 800 clamp(4rem, 17vw, 16rem)/1 var(--display); color: var(--ink-raised); user-select: none; }
+.wordmark span { display: inline-block; }
+.table-plan { --r: 118px; position: relative; width: 290px; height: 290px; margin: 40px auto 0; }
+.table-top { position: absolute; inset: 62px; display: grid; place-content: center; text-align: center; line-height: 1.1; border-radius: 50%; background: var(--ink); color: var(--white); }
+.table-top b { font: 800 3.6rem/1 var(--display); color: var(--saffron); }
+.chair { position: absolute; left: 50%; top: 50%; width: 28px; height: 28px; margin: -14px; border-radius: 10px 10px 50% 50%; background: var(--white); border: 3px solid var(--ink); transform: rotate(var(--a)) translateY(calc(var(--r) * -1)); transition: transform .5s cubic-bezier(.3,1.6,.5,1); animation: pop .35s ease-out; }
+@keyframes pop { from { scale: 0; } }
+.stepper { display: flex; gap: 8px; margin-top: 6px; }
+.stepper input { margin: 0; text-align: center; }
+.stepper button { flex: 0 0 50px; border-radius: 12px; background: var(--ink); color: var(--white); font-size: 1.3rem; }
+
 /* 404 */
 .lost { min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 20px; text-align: center; padding: 24px; background: var(--ink); color: var(--white); }
 .lost h1 { font-size: clamp(6rem, 24vw, 15rem); color: var(--saffron); }
@@ -192,6 +217,7 @@ h2 { font-size: clamp(2.2rem, 5.5vw, 4.4rem); font-weight: 800; }
   .nav-links.open { display: flex; }
   .nav-links a { display: block; padding: 12px 0; }
   .logo img { width: 108px; }
+  .hint { left: 50%; bottom: auto; top: 112px; font-size: .75rem; }
   .skip { top: 82px; bottom: auto; right: var(--pad); }
   .dots { right: 2px; top: 32%; }
   .still { width: 74vw; right: 13vw; top: 31%; }
