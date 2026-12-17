@@ -33,25 +33,72 @@
   </header>
   <main>
     <section class="home" id="home">
-      <div class="stage" aria-hidden="true">
+      <div class="stage">
         <img class="still" src="./assets/images/food2.png" alt="">
-        <canvas id="plate-canvas"></canvas>
+        <canvas id="plate-canvas" aria-hidden="true"></canvas>
+        <a class="skip" href="#signatures">Skip to the menu</a>
+        <div class="dots" role="group" aria-label="Choose a dish"><button type="button" aria-label="Grilled chicken salad" aria-current="true"></button><button type="button" aria-label="Chicken biryani"></button><button type="button" aria-label="Chicken Karahi"></button><button type="button" aria-label="Royal butter chicken"></button><button type="button" aria-label="Seekh kebab"></button><button type="button" aria-label="Sushi platter"></button><button type="button" aria-label="Margherita pizza"></button><button type="button" aria-label="Mediterranean bowl"></button><button type="button" aria-label="Garden fusilli"></button><button type="button" aria-label="Balsamic penne salad"></button><button type="button" aria-label="Molten lava cake"></button><button type="button" aria-label="Cinnamon kheer"></button></div>
       </div>
       <div class="panels">
         <div class="panel">
           <h1 class="hero-title">Come hungry.</h1>
-          <p data-intro>Karachi's table since 2007. Start with our grilled chicken salad, then scroll to turn the plate.</p>
+          <p data-intro>Karachi's table since 2007. Scroll to turn the plate through twelve of our favourites.</p>
           <div class="actions" data-intro><button type="button" class="btn" data-add="grilled-chicken-salad">Add to order, Rs 990</button><a class="btn btn-ghost" href="menu.html">See all dishes</a></div>
         </div>
         <div class="panel">
-          <h2>Crunch first.</h2>
-          <p>Olivier crouton salad: creamy egg and dill, sweet peas, ripe tomato and rye croutons.</p>
-          <div class="actions"><button type="button" class="btn" data-add="olivier-crouton-salad">Add to order, Rs 850</button></div>
+          <h2>Biryani, on dum.</h2>
+          <p>Saffron basmati layered with masala chicken, fried onion and mint.</p>
+          <div class="actions"><button type="button" class="btn" data-add="chicken-biryani">Add to order, Rs 1,190</button></div>
+        </div>
+        <div class="panel">
+          <h2>Straight from the wok.</h2>
+          <p>Chicken karahi with tomato, green chilli, ginger and cracked black pepper.</p>
+          <div class="actions"><button type="button" class="btn" data-add="chicken-karahi">Add to order, Rs 1,790</button></div>
+        </div>
+        <div class="panel">
+          <h2>Butter chicken.</h2>
+          <p>Tandoori chicken in tomato gravy with cashew, fenugreek and cream.</p>
+          <div class="actions"><button type="button" class="btn" data-add="royal-butter-chicken">Add to order, Rs 1,650</button></div>
+        </div>
+        <div class="panel">
+          <h2>Off the coals.</h2>
+          <p>Seekh kebab: minced beef skewers with lemon, onion and mint.</p>
+          <div class="actions"><button type="button" class="btn" data-add="seekh-kebab">Add to order, Rs 1,250</button></div>
+        </div>
+        <div class="panel">
+          <h2>Roll with it.</h2>
+          <p>Sushi platter: maki, salmon sashimi, prawns, pickled ginger and wasabi.</p>
+          <div class="actions"><button type="button" class="btn" data-add="sushi-platter">Add to order, Rs 2,690</button></div>
+        </div>
+        <div class="panel">
+          <h2>Wood fired.</h2>
+          <p>Margherita pizza with San Marzano tomato, mozzarella and basil.</p>
+          <div class="actions"><button type="button" class="btn" data-add="margherita-pizza">Add to order, Rs 1,350</button></div>
+        </div>
+        <div class="panel">
+          <h2>A full bowl.</h2>
+          <p>Mediterranean bowl: grilled chicken, red rice, corn and avocado cream.</p>
+          <div class="actions"><button type="button" class="btn" data-add="mediterranean-bowl">Add to order, Rs 1,250</button></div>
+        </div>
+        <div class="panel">
+          <h2>Twirl time.</h2>
+          <p>Garden fusilli with blistered tomatoes, asparagus, peas and basil.</p>
+          <div class="actions"><button type="button" class="btn" data-add="garden-fusilli">Add to order, Rs 1,190</button></div>
         </div>
         <div class="panel">
           <h2>Then the glaze.</h2>
           <p>Balsamic penne salad: sweet corn, peppers and crisp greens under a dark, sticky glaze.</p>
           <div class="actions"><button type="button" class="btn" data-add="balsamic-penne-salad">Add to order, Rs 890</button></div>
+        </div>
+        <div class="panel">
+          <h2>Break it open.</h2>
+          <p>Molten lava cake: dark chocolate with a flowing centre.</p>
+          <div class="actions"><button type="button" class="btn" data-add="molten-lava-cake">Add to order, Rs 750</button></div>
+        </div>
+        <div class="panel">
+          <h2>Something sweet.</h2>
+          <p>Slow-cooked rice pudding with cinnamon and almonds.</p>
+          <div class="actions"><button type="button" class="btn" data-add="cinnamon-kheer">Add to order, Rs 450</button></div>
         </div>
       </div>
     </section>
