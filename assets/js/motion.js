@@ -10,22 +10,32 @@
     gsap.ticker.lagSmoothing(0);
   }
 
-  // signature dishes travel sideways while the page scrolls
-  gsap.matchMedia().add("(min-width: 900px) and (min-height: 640px)", () => {
-    const section = $("#signatures"), track = $("#rail-track");
-    if (!section) return;
+  // signature dishes travel sideways while the page scrolls down, on every screen size
+  const section = $("#signatures"), track = $("#rail-track");
+  if (section && track) {
     section.classList.add("pinned");
+    ScrollTrigger.config({ ignoreMobileResize: true }); // a phone's address bar shouldn't restart the slide
+    const meter = document.createElement("div");
+    meter.className = "rail-meter";
+    meter.setAttribute("aria-hidden", "true");
+    meter.innerHTML = "<i></i>";
+    section.append(meter);
     const distance = () => Math.max(0, track.scrollWidth - document.documentElement.clientWidth);
-    const move = gsap.to(track, {
-      x: () => -distance(), ease: "none",
-      scrollTrigger: { trigger: section, start: "top top", end: () => "+=" + distance(), pin: true, scrub: .8, invalidateOnRefresh: true, refreshPriority: 1 }
-    });
+    const slide = { trigger: section, start: "top top", end: () => "+=" + distance(), scrub: .8, invalidateOnRefresh: true };
+    const move = gsap.to(track, { x: () => -distance(), ease: "none", scrollTrigger: { ...slide, pin: true, refreshPriority: 1 } });
+    gsap.fromTo(meter.firstChild, { scaleX: .06 }, { scaleX: 1, ease: "none", scrollTrigger: { ...slide } });
     $$(".dish-photo img", track).forEach(img => gsap.fromTo(img, { xPercent: -7, scale: 1.18 }, {
       xPercent: 7, scale: 1.18, ease: "none",
       scrollTrigger: { trigger: img.closest(".dish"), containerAnimation: move, start: "left right", end: "right left", scrub: true }
     }));
-    return () => section.classList.remove("pinned");
-  });
+    // keyboard users: bring a focused card into view by scrolling the page to it
+    track.addEventListener("focusin", e => {
+      const card = e.target.closest(".dish"), st = move.scrollTrigger;
+      section.scrollLeft = 0;
+      const y = st.start + Math.min(distance(), Math.max(0, card.offsetLeft - 40));
+      window.lenis ? window.lenis.scrollTo(y) : window.scrollTo(0, y);
+    });
+  }
 
   // marquee that leans into the scroll direction
   const strip = $(".marquee-track");

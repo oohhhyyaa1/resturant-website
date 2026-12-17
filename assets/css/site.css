@@ -93,12 +93,23 @@ h2 { font-size: clamp(2.2rem, 5.5vw, 4.4rem); font-weight: 800; }
 
 /* signature rail */
 .signatures { background: var(--ink); color: var(--white); padding: 110px 0 80px; overflow: hidden; }
-.signatures.pinned { height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 70px 0 10px; }
+.signatures.pinned { height: 100vh; height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: 70px 0 10px; }
 .signatures h2 { padding: 0 var(--pad); font-size: clamp(2rem, 4.5vw, 3.6rem); }
 .rail { display: flex; gap: 24px; padding: 30px var(--pad); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--pad); }
 .pinned .rail { overflow: visible; width: max-content; scroll-snap-type: none; }
 .rail .dish { flex: 0 0 min(360px, 82vw); scroll-snap-align: start; }
 .pinned .dish-photo { aspect-ratio: auto; height: min(270px, 30vh); }
+
+.rail-meter { width: min(320px, 60vw); height: 6px; margin: 4px var(--pad) 0; border-radius: 99px; background: var(--ink-raised); overflow: hidden; }
+.rail-meter i { display: block; height: 100%; background: var(--saffron); transform-origin: left; }
+@media (max-height: 700px) {
+  .pinned h2 { font-size: 1.8rem; }
+  .pinned .rail { padding-block: 16px; }
+  .pinned .dish-photo { height: 28vh; }
+  .pinned .dish-body { padding: 14px 18px; }
+  .pinned .dish-text { display: none; }
+  .pinned .dish-buy { margin-top: 10px; padding-top: 10px; }
+}
 
 /* menu */
 .filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 36px 0 14px; align-items: center; }
