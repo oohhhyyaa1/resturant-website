@@ -1,12 +1,12 @@
 {
   "name": "foodhub-restaurant-site",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
-    "build": "tailwindcss -c ./assets/js/tailwind.config.js -i ./assets/css/tailwind.input.css -o ./assets/css/tailwind.css --minify",
-    "watch": "tailwindcss -c ./assets/js/tailwind.config.js -i ./assets/css/tailwind.input.css -o ./assets/css/tailwind.css --watch"
+    "build": "esbuild src/scene.js --bundle --minify --format=iife --legal-comments=inline --outfile=assets/js/scene.bundle.js"
   },
   "devDependencies": {
-    "tailwindcss": "^3.4.17"
+    "esbuild": "^0.25.0",
+    "three": "^0.187.0"
   }
 }

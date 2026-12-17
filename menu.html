@@ -1,338 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Full Menu | FoodHub</title><meta name="description" content="Explore FoodHub's signature starters, mains, desserts, and refreshing drinks."><meta property="og:type" content="website"><meta property="og:title" content="Full Menu | FoodHub"><meta property="og:description" content="Explore FoodHub's signature starters, mains, desserts, and refreshing drinks."><meta property="og:image" content="./assets/images/logo.svg">
-  <meta name="description" content="Explore the FoodHub menu, from signature starters and mains to desserts and refreshing drinks.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Full menu | FoodHub</title>
+  <meta name="description" content="Every FoodHub dish: starters, mains, desserts and drinks, with prices.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Full Menu | FoodHub">
-  <meta property="og:description" content="Explore the FoodHub menu, from signature starters and mains to desserts and refreshing drinks.">
+  <meta property="og:title" content="Full menu | FoodHub">
+  <meta property="og:description" content="Every FoodHub dish: starters, mains, desserts and drinks, with prices.">
   <meta property="og:image" content="./assets/images/logo.svg">
-  <meta name="theme-color" content="#292641">
-    
-    
-
-    <link rel="stylesheet" href="./assets/css/tailwind.css">
-  <link rel="stylesheet" href="./assets/css/tailwind.css"><link rel="stylesheet" href="./assets/css/foodhub.css">
-    
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-  
-  <link rel="alternate icon" href="./assets/images/logo.svg">
-<link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml"><link rel="alternate icon" href="./assets/images/logo.svg"></head>
-<body class="font-rubik">
-    <div class="container mx-auto">
-      <header>
-        <nav class="fixed top-0 left-1/2 transform -translate-x-1/2 w-full py-5 px-8 bg-white/95 border-b border-black/5 shadow-sm z-50">
-          <div class="navbar-wrapper flex justify-between items-center max-w-7xl mx-auto">
-            <a href="index.html">
-              <img src="./assets/images/logo.svg" alt="logo" width="130" />
-            </a>
-
-            <ul class="navbar-nav absolute top-[91px] left-0 w-full h-[calc(100vh-91px)] flex flex-col items-center gap-8 p-9 bg-white/90 backdrop-blur-lg translate-y-12 opacity-0 invisible pointer-events-none transition-all duration-300 ease-in-out md:static md:flex-row md:bg-transparent md:backdrop-blur-none md:translate-y-0 md:opacity-100 md:visible md:pointer-events-auto md:h-auto md:w-auto md:p-0">
-              <li><a href="index.html" class="nav-link text-space-cadet text-sm hover:text-saffron transition-colors duration-250">Home</a></li>
-              <li><a href="index.html#about" class="nav-link text-space-cadet text-sm hover:text-saffron transition-colors duration-250">About</a></li>
-              <li><a href="index.html#services" class="nav-link text-space-cadet text-sm hover:text-saffron transition-colors duration-250">Services</a></li>
-              <li><a href="index.html#menu" class="nav-link text-space-cadet text-sm hover:text-saffron transition-colors duration-250">Our Menu</a></li>
-              <li><a href="index.html#testimonials" class="nav-link text-space-cadet text-sm hover:text-saffron transition-colors duration-250">Testimonials</a></li>
-            </ul><div class="cart-total p-5 border-t border-b border-gray-200"><p class="total-text flex justify-between font-semibold text-space-cadet">Subtotal: <span class="total-price text-space-cadet">Rs 0</span></p></div>
-<div class="cart-btn-group bg-white fixed bottom-0 left-0 right-0 flex justify-between items-center gap-5 p-5 border-t border-gray-200">
-            <button class="btn btn-secondary px-6 py-3 bg-cultured text-space-cadet font-medium rounded-lg hover:bg-gray-200 transition-colors">View order</button>
-            <button class="btn btn-primary px-6 py-3 bg-saffron text-space-cadet font-medium rounded-lg hover:opacity-90 transition-colors">Checkout</button>
-          </div>
-        </div>
-      </header>
-
-      <main class="menu-page pt-32 pb-20 px-4 md:px-8 lg:px-16">
-        <section class="product" id="menu">
-          <div class="menu-header text-center mb-12">
-            <h2 class="section-title text-3xl md:text-4xl lg:text-5xl font-bold text-space-cadet mb-6">Chef's Signature Collection</h2>
-            <p class="section-text text-rhythm text-lg max-w-2xl mx-auto">Experience culinary artistry with our most requested dishes, crafted from locally sourced ingredients and traditional techniques.</p>
-          </div>
-
-          <div class="menu-filters flex flex-wrap justify-center gap-3 mb-10" role="group" aria-label="Filter menu by category">
-<button type="button" class="filter-btn active px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="all" aria-pressed="true">All</button>
-<button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="starters" aria-pressed="false">Starters</button>
-<button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="mains" aria-pressed="false">Mains</button>
-<button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="desserts" aria-pressed="false">Desserts</button>
-<button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="drinks" aria-pressed="false">Drinks</button>
-</div>
-<div class="menu-filters flex flex-wrap justify-center gap-3 mb-10" role="group" aria-label="Filter menu by category"><button type="button" class="filter-btn active px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="starters" aria-pressed="false">Starters</button><button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="mains" aria-pressed="false">Mains</button><button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="desserts" aria-pressed="false">Desserts</button><button type="button" class="filter-btn px-5 py-2 bg-cultured text-space-cadet rounded-full text-sm font-medium" data-filter="drinks" aria-pressed="false">Drinks</button></div><div class="products-grid menu-products-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-            
-            <a href="#" class="group">
-              <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
-                <div class="relative overflow-hidden">
-                  <img loading="lazy" src="./assets/images/menu1.jpg" alt="Black Truffle Risotto" 
-                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
-                  <div class="card-badge absolute top-4 left-4 bg-pistachio text-space-cadet px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1">
-                    <ion-icon name="leaf" class="text-sm"></ion-icon>
-                    <p>Vegetarian</p>
-                  </div>
-                </div>
-                <div class="product-content p-6">
-                  <div class="wrapper flex justify-between items-start mb-4">
-                    <h3 class="product-name text-lg font-bold text-space-cadet">Black Truffle Risotto</h3>
-                    <p class="product-price bg-saffron text-space-cadet px-3 py-1.5 rounded-lg font-bold text-lg">
-                      <span class="text-xs align-super">Rs</span>1850
-                    </p>
-                  </div>
-                  <p class="product-text text-rhythm text-sm mb-4 leading-relaxed">
-                    Arborio rice slowly cooked in vegetable broth with fresh black truffle, Parmigiano-Reggiano, wild mushrooms, and white wine reduction.
-                  </p>
-                  <div class="product-info">
-                    <div class="product-rating flex items-center gap-1 text-amber-500">
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star-half"></ion-icon>
-                      <span class="rating-text text-xs text-rhythm ml-2">4.7</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-
-            <a href="#" class="group">
-              <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
-                <div class="relative overflow-hidden">
-                  <img loading="lazy" src="./assets/images/menu2.jpg" alt="Royal Butter Chicken" 
-                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
-                  <div class="card-badge absolute top-4 left-4 bg-red-orange-crayola text-space-cadet px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1">
-                    <ion-icon name="flame" class="text-sm"></ion-icon>
-                    <p>Spicy</p>
-                  </div>
-                </div>
-                <div class="product-content p-6">
-                  <div class="wrapper flex justify-between items-start mb-4">
-                    <h3 class="product-name text-lg font-bold text-space-cadet">Royal Butter Chicken</h3>
-                    <p class="product-price bg-saffron text-space-cadet px-3 py-1.5 rounded-lg font-bold text-lg">
-                      <span class="text-xs align-super">Rs</span>1650
-                    </p>
-                  </div>
-                  <p class="product-text text-rhythm text-sm mb-4 leading-relaxed">
-                    Tandoori chicken simmered in rich tomato gravy with cashew paste, fenugreek, cream, and house-blended spices. Served with garlic naan.
-                  </p>
-                  <div class="product-info">
-                    <div class="product-rating flex items-center gap-1 text-amber-500">
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <span class="rating-text text-xs text-rhythm ml-2">5.0</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-
-            <a href="#" class="group">
-              <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
-                <div class="relative overflow-hidden">
-                  <img loading="lazy" src="./assets/images/menu3.jpg" alt="Salmon Tataki" 
-                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
-                </div>
-                <div class="product-content p-6">
-                  <div class="wrapper flex justify-between items-start mb-4">
-                    <h3 class="product-name text-lg font-bold text-space-cadet">Salmon Tataki</h3>
-                    <p class="product-price bg-saffron text-space-cadet px-3 py-1.5 rounded-lg font-bold text-lg">
-                      <span class="text-xs align-super">Rs</span>2250
-                    </p>
-                  </div>
-                  <p class="product-text text-rhythm text-sm mb-4 leading-relaxed">
-                    Lightly seared Atlantic salmon with ponzu sauce, avocado mousse, crispy shallots, sesame seeds, and microgreens. Gluten-free option available.
-                  </p>
-                  <div class="product-info">
-                    <div class="product-rating flex items-center gap-1 text-amber-500">
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star-outline"></ion-icon>
-                      <span class="rating-text text-xs text-rhythm ml-2">4.2</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-
-            <a href="#" class="group">
-              <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
-                <div class="relative overflow-hidden">
-                  <img loading="lazy" src="./assets/images/menu4.jpg" alt="Wild Mushroom Ravioli" 
-                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
-                  <div class="card-badge absolute top-4 left-4 bg-pistachio text-space-cadet px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1">
-                    <ion-icon name="leaf" class="text-sm"></ion-icon>
-                    <p>Vegan</p>
-                  </div>
-                </div>
-                <div class="product-content p-6">
-                  <div class="wrapper flex justify-between items-start mb-4">
-                    <h3 class="product-name text-lg font-bold text-space-cadet">Wild Mushroom Ravioli</h3>
-                    <p class="product-price bg-saffron text-space-cadet px-3 py-1.5 rounded-lg font-bold text-lg">
-                      <span class="text-xs align-super">Rs</span>1450
-                    </p>
-                  </div>
-                  <p class="product-text text-rhythm text-sm mb-4 leading-relaxed">
-                    Handmade pasta filled with porcini, shiitake, and oyster mushrooms in sage brown butter, topped with truffle oil and walnut crumble.
-                  </p>
-                  <div class="product-info">
-                    <div class="product-rating flex items-center gap-1 text-amber-500">
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <span class="rating-text text-xs text-rhythm ml-2">4.9</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-
-            <a href="#" class="group">
-              <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
-                <div class="relative overflow-hidden">
-                  <img loading="lazy" src="./assets/images/menu5.jpg" alt="Angus Ribeye Steak" 
-                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
-                </div>
-                <div class="product-content p-6">
-                  <div class="wrapper flex justify-between items-start mb-4">
-                    <h3 class="product-name text-lg font-bold text-space-cadet">Angus Ribeye Steak</h3>
-                    <p class="product-price bg-saffron text-space-cadet px-3 py-1.5 rounded-lg font-bold text-lg">
-                      <span class="text-xs align-super">Rs</span>2950
-                    </p>
-                  </div>
-                  <p class="product-text text-rhythm text-sm mb-4 leading-relaxed">
-                    12oz grass-fed Angus ribeye with red wine jus, roasted garlic mashed potatoes, grilled asparagus, and caramelized shallots.
-                  </p>
-                  <div class="product-info">
-                    <div class="product-rating flex items-center gap-1 text-amber-500">
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star-half"></ion-icon>
-                      <span class="rating-text text-xs text-rhythm ml-2">4.6</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-
-            <a href="#" class="group">
-              <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 h-full">
-                <div class="relative overflow-hidden">
-                  <img loading="lazy" src="./assets/images/menu1.jpg" alt="Mediterranean Bowl" 
-                       class="product-img w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" />
-                  <div class="card-badge absolute top-4 left-4 bg-pistachio text-space-cadet px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1">
-                    <ion-icon name="leaf" class="text-sm"></ion-icon>
-                    <p>Healthy</p>
-                  </div>
-                </div>
-                <div class="product-content p-6">
-                  <div class="wrapper flex justify-between items-start mb-4">
-                    <h3 class="product-name text-lg font-bold text-space-cadet">Mediterranean Bowl</h3>
-                    <p class="product-price bg-saffron text-space-cadet px-3 py-1.5 rounded-lg font-bold text-lg">
-                      <span class="text-xs align-super">Rs</span>1250
-                    </p>
-                  </div>
-                  <p class="product-text text-rhythm text-sm mb-4 leading-relaxed">
-                    Quinoa base with grilled halloumi, cherry tomatoes, kalamata olives, cucumber, red onion, feta, and lemon-herb dressing.
-                  </p>
-                  <div class="product-info">
-                    <div class="product-rating flex items-center gap-1 text-amber-500">
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star-outline"></ion-icon>
-                      <span class="rating-text text-xs text-rhythm ml-2">4.3</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <p class="menu-note text-center text-rhythm text-sm flex items-center justify-center gap-2">
-            <ion-icon name="time-outline" class="text-saffron"></ion-icon>
-            Average preparation time: 20-30 minutes
-          </p>
-        </section>
-      </main>
-
-      <footer class="bg-space-cadet text-white py-12 px-4 md:px-8 lg:px-16">
-        <div class="max-w-7xl mx-auto">
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
-            <div class="footer-brand">
-              <a href="index.html">
-                <img loading="lazy"
-                  src="./assets/images/logo-footer.svg"
-                  alt="FoodHub Logo"
-                  class="footer-logo w-32 mb-4"
-                />
-              </a>
-              <p class="footer-tagline text-gray-300">Delicious food since 2007.</p>
-            </div>
-
-            <div class="footer-column">
-              <h4 class="footer-heading text-saffron font-bold mb-4">Quick Links</h4>
-              <ul class="space-y-2">
-                <li><a href="index.html" class="text-gray-300 hover:text-saffron transition-colors">Home</a></li>
-                <li><a href="#menu" class="text-gray-300 hover:text-saffron transition-colors">Menu</a></li>
-                <li><a href="index.html#about" class="text-gray-300 hover:text-saffron transition-colors">About</a></li>
-                <li><a href="index.html#testimonials" class="text-gray-300 hover:text-saffron transition-colors">Reviews</a></li>
-              </ul>
-            </div>
-
-            <div class="footer-column">
-              <h4 class="footer-heading text-saffron font-bold mb-4">Contact</h4>
-              <ul class="space-y-2">
-                <li><a href="tel:+923001234567" class="text-gray-300 hover:text-saffron transition-colors">+92 300 1234567</a></li>
-                <li><a href="mailto:info@foodhub.com" class="text-gray-300 hover:text-saffron transition-colors">info@foodhub.com</a></li>
-                <li class="text-gray-300">Main Street, Karachi</li>
-              </ul>
-            </div>
-
-            <div class="footer-column">
-              <h4 class="footer-heading text-saffron font-bold mb-4">Hours</h4>
-              <ul class="space-y-2">
-                <li class="text-gray-300">Mon-Sun: 12PM - 12AM</li>
-                <li class="text-gray-300">Friday Prayer Break: 1PM-2PM</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="mt-12 pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="social-link flex gap-4">
-              <a href="#" aria-label="Instagram" class="text-gray-300 hover:text-saffron transition-colors">
-                <ion-icon name="logo-instagram" class="text-xl"></ion-icon>
-              </a>
-              <a href="#" aria-label="Facebook" class="text-gray-300 hover:text-saffron transition-colors">
-                <ion-icon name="logo-facebook" class="text-xl"></ion-icon>
-              </a>
-              <a href="#" aria-label="Foodpanda" class="text-gray-300 hover:text-saffron transition-colors">
-                <ion-icon name="fast-food" class="text-xl"></ion-icon>
-              </a>
-            </div>
-
-            <p class="copyright text-gray-400 text-sm">
-              © <span id="year"></span> FoodHub. All rights reserved.
-            </p>
-          </div>
-        </div>
-      </footer>
+  <meta name="theme-color" content="#1b1838">
+  <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Monoton&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/site.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="logo" href="index.html"><img src="./assets/images/logo-footer.svg" alt="FoodHub home"></a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#story">Our story</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+        <li><a href="index.html#reservation">Reserve a table</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="cart-open" id="cart-open" aria-expanded="false" aria-controls="cart"><span>Your order</span><b id="cart-count">0</b></button>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu ☰</button>
+  </header>
+  <main>
+    <div class="page-head"><div class="wrap"><h1>The full menu</h1><p class="lede">Search, filter and add dishes to your order.</p></div></div>
+    <section class="section full-menu">
+      <div class="wrap">
+        <div class="filters" role="group" aria-label="Filter the menu"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="starters" aria-pressed="false">Starters</button><button type="button" data-filter="mains" aria-pressed="false">Mains</button><button type="button" data-filter="desserts" aria-pressed="false">Desserts</button><button type="button" data-filter="drinks" aria-pressed="false">Drinks</button><button type="button" data-filter="veg" aria-pressed="false">Vegetarian</button><button type="button" data-filter="spicy" aria-pressed="false">Spicy</button><button type="button" data-filter="seafood" aria-pressed="false">Seafood</button><input type="search" id="menu-search" placeholder="Search dishes" aria-label="Search dishes"></div>
+        <p id="menu-status" role="status"></p>
+        <div class="menu-grid" id="menu-grid"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><img src="./assets/images/logo-footer.svg" alt="FoodHub" width="130" height="34"><p>Delicious food since 2007.</p></div>
+        <div><h3>Visit</h3><p>Main Street, Karachi<br><a href="tel:+923001234567">+92 300 1234567</a><br><a href="mailto:info@foodhub.com">info@foodhub.com</a></p></div>
+        <div><h3>Hours</h3><p>Monday to Sunday, 12pm to 12am<br>Friday prayer break, 1pm to 2pm</p></div>
+        <div><h3>Seasonal menu news</h3><form class="news" id="news-form"><input type="email" required placeholder="Your email" aria-label="Your email"><button class="btn btn-small" type="submit">Subscribe</button></form><p id="news-message" role="status"></p></div>
+      </div>
+      <p class="copyright">© <span data-year></span> FoodHub. All rights reserved. Some dish photos from Unsplash.</p>
     </div>
+  </footer>
 
-    <script src="assets/js/foodhub.js"></script>
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="cart" id="cart" aria-label="Your order" data-lenis-prevent inert>
+    <header><h2>Your order</h2><button type="button" class="link" id="cart-close">Close</button></header>
+    <ul id="cart-list"></ul>
+    <footer><p class="total">Subtotal <span id="cart-total">Rs 0</span></p><button type="button" class="btn" id="cart-checkout">Checkout</button><p id="cart-note" role="status"></p></footer>
+  </aside>
+  <p class="toast" id="toast" role="status"></p>
 
-    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script src="./assets/vendor/gsap.min.js" defer></script>
+  <script src="./assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="./assets/vendor/SplitText.min.js" defer></script>
+  <script src="./assets/vendor/Flip.min.js" defer></script>
+  <script src="./assets/vendor/lenis.min.js" defer></script>
+  <script src="./assets/js/dishes.js" defer></script>
+  <script src="./assets/js/app.js" defer></script>
+  <script src="./assets/js/motion.js" defer></script>
 </body>
 </html>
